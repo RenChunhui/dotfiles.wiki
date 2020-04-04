@@ -1,4 +1,8 @@
-国内安装 Homebrew 特别慢或者根本无法安装，最好的办法当然是使用代理，但并非每个人都具备，下面介绍使用国内镜像源的办法安装。
+<div align="center">
+  <img src="https://brew.sh/assets/img/homebrew-256x256.png" alt="Homebrew">
+</div>
+
+> 国内安装 Homebrew 特别慢或者根本无法安装，最好的办法当然是使用代理，但并非每个人都具备，下面介绍使用国内镜像源的办法安装。
 
 * **第一步**: 将安装文件 [install.sh](https://raw.githubusercontent.com/Homebrew/install/master/install.sh) 下载至本地。我以放在 `~` 目录为例。
 ``` sh
